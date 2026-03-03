@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffe - Carrito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/carrito.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span>☕ Coffe</span>
+        </div>
+        <div class="nav-right-group">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="contactenos.html" class="bold">Contactenos</a>
+            </div>
+            <div class="nav-icons">
+                <a href="carrito.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="login.html"><i class="fa-solid fa-user"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="cart-container">
+        <section class="cart-left">
+            <div class="cart-header">
+                <h1><i class="fa-solid fa-cart-shopping"></i> Tu carrito</h1>
+                <p>Revisa tus productos antes de finalizar la compra</p>
+            </div>
+
+            <div class="empty-cart-card">
+                <div class="empty-icon">
+                    <i class="fa-solid fa-cart-plus"></i>
+                </div>
+                <h2>Tu carrito está vacío</h2>
+                <p>¡Descubre productos increíbles y comienza tu compra!</p>
+                <a href="menu.html" class="btn-explore">
+                    <i class="fa-solid fa-magnifying-glass"></i> Explorar Productos
+                </a>
+            </div>
+        </section>
+
+        <aside class="cart-right">
+            <div class="summary-card">
+                <h3><i class="fa-solid fa-box-open"></i> Resumen del Pedido</h3>
+                
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$ 0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Envío</span>
+                    <span class="free-text">Gratis</span>
+                </div>
+                <div class="summary-total">
+                    <label>Total</label>
+                    <span>$ 0</span>
+                </div>
+
+                <hr>
+
+                <h4><i class="fa-solid fa-circle-info"></i> Información del Pedido</h4>
+                <div class="order-form">
+                    <div class="input-group">
+                        <label>Dirección completa</label>
+                        <input type="text">
+                    </div>
+                    
+                    <div class="row-inputs">
+                        <div class="input-group">
+                            <label>Ciudad</label>
+                            <input type="text">
+                        </div>
+                        <div class="input-group">
+                            <label>Código Postal</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Método de pago</label>
+                        <input type="text">
+                    </div>
+
+                    <button class="btn-finish">
+                        <i class="fa-solid fa-check-double"></i> Finalizar compra
+                    </button>
+                </div>
+
+                <div class="security-info">
+                    <p><i class="fa-regular fa-circle-check"></i> Compra segura y protegida</p>
+                    <p><i class="fa-solid fa-box"></i> Envío gratis en compras > $100.000</p>
+                    <p><i class="fa-solid fa-user-shield"></i> Atención al cliente 24/7</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+</body>
+</html>
